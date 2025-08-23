@@ -7,10 +7,10 @@ public class TestClass {
     @Test
 
     public void test() {
-        System.out.println("Hello, TestNG");
+        System.out.println("Hello, TestNG");//Hello
         WebDriver Chromedriver = new ChromeDriver();  //Declaration + Assignation For variable
-        System.out.println(Chromedriver);
-        Chromedriver.quit();
+        System.out.println(Chromedriver);//Print Variable
+        Chromedriver.quit();//Close Browser
 
     }
 }
